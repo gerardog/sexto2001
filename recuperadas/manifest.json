@@ -1,0 +1,3115 @@
+{
+  "method": "Revisión visual de todas las imágenes; coincidencia de escenas, objetos y epígrafes. No se identifican personas por sus caras ni se verifica su estado de salud. Todas las asociaciones son heurísticas, no nombres de archivo comprobados.",
+  "summary": {
+    "received": 96,
+    "historical_references": 164,
+    "restored": 35,
+    "high_confidence": 18,
+    "medium_confidence": 17,
+    "already_present": 4,
+    "unresolved": 125,
+    "generated_historical_thumbnails": 29
+  },
+  "historical_images": [
+    {
+      "path": "5zonas.gif",
+      "referenced_by": [
+        "links.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "actual.gif",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "dolar.gif",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "dzone.gif",
+      "referenced_by": [
+        "links.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/caza.gif",
+      "referenced_by": [
+        "fotos/caza.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/gorda.jpg",
+      "referenced_by": [
+        "fotos/caza.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/ig.gif",
+      "referenced_by": [
+        "fotos/cancun.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/A comeeeer.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 54,
+      "confidence": "media",
+      "reason": "Grupo comiendo en restaurante. Hay otras cenas posibles (84); asociación plausible, no demostrada.",
+      "thumbnail": "fotos/lib/1/thum/A comeeeer_t.jpg",
+      "candidates": [
+        54,
+        84,
+        91
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Ah! habia algo mas que piletas en el hotel.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 5,
+      "confidence": "media",
+      "reason": "Paseo ajardinado del complejo hotelero, sin piscinas.",
+      "thumbnail": "fotos/lib/1/thum/Ah! habia algo mas que piletas en el hotel_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Cara de YA NOS VAMOO.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        38,
+        44
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Chicho & Ruso.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Cocobongo difrazes.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 28,
+      "confidence": "media",
+      "reason": "Fiesta con disfraces, sombrero llamativo y camiseta CH; lugar no verificado.",
+      "thumbnail": "fotos/lib/1/thum/Cocobongo difrazes_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Dicen que esas balzas son inrobables.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 42,
+      "confidence": "media",
+      "reason": "Flotadores transparentes en laguna rocosa; interpretación plausible de balzas, no autenticada.",
+      "thumbnail": "fotos/lib/1/thum/Dicen que esas balzas son inrobables_t.jpg",
+      "candidates": [
+        42
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/FAchaaa.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Holanda te mato.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Johny_Cuchu.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/La banda del gordo.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        14,
+        30,
+        63
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/La banda del gordo2.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        14,
+        30,
+        63
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/La banda del gordo3.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        14,
+        30,
+        63
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Lanchitasss.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 16,
+      "confidence": "media",
+      "reason": "Grupo posando dentro de una lancha.",
+      "thumbnail": "fotos/lib/1/thum/Lanchitasss_t.jpg",
+      "candidates": [
+        16,
+        55
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Lanchitasss_aprende a manejar imbecil!!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 55,
+      "confidence": "media",
+      "reason": "Lanchas navegando con estela; asignación entre las dos lanchas no comprobable.",
+      "thumbnail": "fotos/lib/1/thum/Lanchitasss_aprende a manejar imbecil!!_t.jpg",
+      "candidates": [
+        16,
+        55
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Ley del Embudo.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Lo unico que se levanta el negro.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Nano y Largo.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Nos vamo e cancun.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 43,
+      "confidence": "media",
+      "reason": "Dos viajeros posando dentro del avión; no se puede verificar si es ida o vuelta.",
+      "thumbnail": "fotos/lib/1/thum/Nos vamo e cancun_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Petalo-fede-facu.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/Playaaaa1.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 72,
+      "confidence": "alta",
+      "reason": "Grupo pequeño posando junto al mar en la playa del hotel.",
+      "thumbnail": "fotos/lib/1/thum/Playaaaa1_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Que rico taco!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 8,
+      "confidence": "media",
+      "reason": "Primer plano de comida en tortilla con salsas y verduras; el plato exacto no se puede demostrar.",
+      "thumbnail": "fotos/lib/1/thum/Que rico taco!_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/Xel-ha.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 68,
+      "confidence": "media",
+      "reason": "Cala rocosa con bañistas compatible con Xel-Há; lugar sin cartel identificable.",
+      "thumbnail": "fotos/lib/1/thum/Xel-ha_t.jpg",
+      "candidates": [
+        68,
+        42
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/banda gordo micro.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 25,
+      "confidence": "alta",
+      "reason": "Foto grupal en un micro; copia grande de la misma toma recibida dos veces.",
+      "thumbnail": "fotos/lib/1/thum/banda gordo micro_t.jpg",
+      "candidates": [
+        4,
+        11,
+        25
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/ezeiza_disturbios.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        44,
+        46,
+        38
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/ezeiza_disturbios2.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        44,
+        46,
+        38
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/la banda del dogor.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        14,
+        30,
+        63
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/llegaste al cielo!.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 37,
+      "confidence": "media",
+      "reason": "Descanso en hamaca entre palmeras; interpretación del epígrafe.",
+      "thumbnail": "fotos/lib/1/thum/llegaste al cielo!_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/pareja en tulum 2.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        56,
+        77
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/1/pareja en tulum.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 77,
+      "confidence": "alta",
+      "reason": "Dos visitantes frente a la construcción de Tulum; otra copia recibida muestra la misma toma.",
+      "thumbnail": "fotos/lib/1/thum/pareja en tulum_t.jpg",
+      "candidates": [
+        77,
+        56
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/sports cancun.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 81,
+      "confidence": "alta",
+      "reason": "Actividad grupal en zona de parque acuático.",
+      "thumbnail": "fotos/lib/1/thum/sports cancun_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/tireeen tireeen.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 75,
+      "confidence": "alta",
+      "reason": "Juego de tirar de la cuerda en la playa; se conserva la copia grande.",
+      "thumbnail": "fotos/lib/1/thum/tireeen tireeen_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/todos al aguaaa.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 64,
+      "confidence": "alta",
+      "reason": "Varias personas en el agua frente al hotel de playa.",
+      "thumbnail": "fotos/lib/1/thum/todos al aguaaa_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/trencitooo.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 57,
+      "confidence": "alta",
+      "reason": "Dos pasajeros en el lateral de un transporte turístico abierto.",
+      "thumbnail": "fotos/lib/1/thum/trencitooo_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/1/tulum.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 95,
+      "confidence": "alta",
+      "reason": "Vista general de las ruinas mayas de Tulum.",
+      "thumbnail": "fotos/lib/1/thum/tulum_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/2/Amante Latino.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Anibaaal.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Caripelas por 10000.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        20,
+        40,
+        50
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Caripelas por 200.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        20,
+        40,
+        50
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Caripelas por muuucho.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        20,
+        40,
+        50
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Churretes!.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Doña Iguana.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/El Dios Cafetero!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/El Macanudo.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 47,
+      "confidence": "media",
+      "reason": "Retrato individual con cigarro grande; hay otra foto de dos personas con cigarros (66).",
+      "thumbnail": "fotos/lib/2/thum/El Macanudo_t.jpg",
+      "candidates": [
+        47,
+        66
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/2/Mariachi Johny.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        52,
+        59
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Mariachi_Johny-Red.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        96
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Mariachi_fede.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        52,
+        59
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Mariachi_red.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        52,
+        59
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Negro orejon.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Otra del Cazagor.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/Petalo.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/coordinadores tulum.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        53
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/2/rastaboys.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 33,
+      "confidence": "alta",
+      "reason": "Dos personas con gorros de franjas rastafari y camisas florales.",
+      "thumbnail": "fotos/lib/2/thum/rastaboys_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/Isla alcohol---digo, isla mujeres.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 18,
+      "confidence": "media",
+      "reason": "Grupo reunido con vasos en una embarcación; destino no verificable.",
+      "thumbnail": "fotos/lib/3/thum/Isla alcohol---digo, isla mujeres_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/La bebida.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 6,
+      "confidence": "alta",
+      "reason": "Botella Oso Negro en primer plano.",
+      "thumbnail": "fotos/lib/3/thum/La bebida_t.jpg",
+      "candidates": [
+        6,
+        70
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/Lo que hace el alcohol.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 89,
+      "confidence": "media",
+      "reason": "Grupo en una habitación con vasos; asociación contextual, no inferencia de consumo.",
+      "thumbnail": "fotos/lib/3/thum/Lo que hace el alcohol_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/Los artistas, con su obra.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 82,
+      "confidence": "alta",
+      "reason": "Grupo posando junto a la mesa cubierta con vasos.",
+      "thumbnail": "fotos/lib/3/thum/Los artistas, con su obra_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/Mama, te juro que era jugo!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 76,
+      "confidence": "media",
+      "reason": "Grupo interactuando alrededor de numerosos vasos de colores.",
+      "thumbnail": "fotos/lib/3/thum/Mama, te juro que era jugo!_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/Una obra maestra_Hic!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 70,
+      "confidence": "alta",
+      "reason": "Primer plano de la composición de vasos de colores.",
+      "thumbnail": "fotos/lib/3/thum/Una obra maestra_Hic!_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/3/mas efectos del alcohol.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/El cordinador, siempre el modelo a seguir.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/Fisura en la Arena.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 67,
+      "confidence": "alta",
+      "reason": "Persona recostada en la arena; se usa la copia de mayor resolución sin inferir su estado.",
+      "thumbnail": "fotos/lib/4/thum/Fisura en la Arena_t.jpg",
+      "candidates": [
+        67,
+        71
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/4/LA MOMIAAA!.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        85,
+        29
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/Quebrados en el barco.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 60,
+      "confidence": "alta",
+      "reason": "Dos personas sentadas e inclinadas en la cubierta de una embarcación; sin inferir salud.",
+      "thumbnail": "fotos/lib/4/thum/Quebrados en el barco_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/4/asi duermen las bestias.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 1,
+      "confidence": "alta",
+      "reason": "Varias personas recostadas en camas de una habitación.",
+      "thumbnail": "fotos/lib/4/thum/asi duermen las bestias_t.jpg",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "fotos/lib/4/el cazagor tambien fisura!.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/el gordo after lanzin.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        9
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/johnny knoxville.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/4/ojitos chinos al sol.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/CANGALLO.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/El cangallo en el Jar Rok.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        14,
+        30,
+        63
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/Las chicas del Cangallo.JPG",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/Sabado de noche por la fiebre.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/Santa Brigida 1.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/brigidas playa.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/brigidas playa2.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/chichis en el wet_n_wild (ilse).jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/las chicas del ilse.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/northlands1.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/northlands2.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/northlands3.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/5/northlands4.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/lib/6/Sexto al Teatro - 1998.jpg",
+      "referenced_by": [
+        "fotos/output2.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/mitchman.gif",
+      "referenced_by": [
+        "fotos/caza.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "fotos/sextovis.gif",
+      "referenced_by": [
+        "index.html",
+        "textos/index.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "grup_barcos.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 62,
+      "confidence": "alta",
+      "reason": "Grupo dentro del agua junto a las lanchas del recorrido.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "grup_esc.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 35,
+      "confidence": "alta",
+      "reason": "Grupo posando en varios niveles de una escalera.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "grup_eze.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 15,
+      "confidence": "media",
+      "reason": "Grupo ante mostradores de aeropuerto; no hay señal legible que confirme Ezeiza.",
+      "candidates": [
+        15,
+        38
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "grup_fiest.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "grup_foto.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "grup_ismuj.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "grup_noche.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        74
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "grup_todos.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 80,
+      "confidence": "media",
+      "reason": "Grupo numeroso en playa hotelera; otra toma de playa (93) también es plausible.",
+      "candidates": [
+        80,
+        93
+      ],
+      "exists_after": true
+    },
+    {
+      "path": "grup_tul.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 36,
+      "confidence": "alta",
+      "reason": "Grupo ante los muros del sitio arqueológico costero.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "grup_vale.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [
+        62,
+        41
+      ],
+      "exists_after": false
+    },
+    {
+      "path": "grup_wet.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "restaurada",
+      "source_id": 3,
+      "confidence": "media",
+      "reason": "Grupo de bañistas ante Guest Services de un parque; Wet & Wild no se lee en la imagen.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "ig.gif",
+      "referenced_by": [
+        "textos/fiesta.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "lavale.gif",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "ya_existente",
+      "reason": "Archivo ya presente; no se reemplaza.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "loabs.gif",
+      "referenced_by": [
+        "links.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "phili.gif",
+      "referenced_by": [
+        "links.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "sov/lalona.gif",
+      "referenced_by": [
+        "links.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "sov3.gif",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "ya_existente",
+      "reason": "Archivo ya presente; no se reemplaza.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "textos/buscado2.jpg",
+      "referenced_by": [
+        "textos/index.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/cancmem.jpg",
+      "referenced_by": [
+        "fotos/cancun.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/cul.jpg",
+      "referenced_by": [
+        "textos/index.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/EL MISMISIMO GORDO!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/FIRE!!! FIRE!!!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/Quien le dio eso a ese!!!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/a los cocineros.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/agachensen! la cana!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/agarrensen cuando dobla.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/agarrensen de la baranda, no de las botellas.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/alegria pa todos.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/aleluya, hermanos!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/anaaaaaa!!!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/donde carajo esta el camion.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/el bals.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/el indio fiestero.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/el primer camion asaltado.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/el segundo camion, tano vivo.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/el tula II.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/ella es timida.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/ellos no son timidos.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/estuvo en la fiesta, en cual.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/exibicinismo gratuito.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/hay amor.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/hay amores.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/la entrada desorganizaDa.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/la fiesta loca del camion.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/la mamadera.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/las caras lo dicen todo.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/las plegarias pre-fiesta.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/llego el camion!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/lo vital, la heladerita.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/nose que poner 2.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/nose que poner.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/poguete loco.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/quien es esa chica.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/quien le saco la botella!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/se viene la banda.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/sexto2001 de traje 2.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/sexto2001 de traje.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/sostenganlo que se cae.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/su sombrero indica todo.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/taxiii!!!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/toda la murga 2.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/toda la murga.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/todos toman 2.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/todos toman 3.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/todos toman 64.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/todos toman.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/un chicho.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/un tapete suelto en palermo!.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/fotosfiesta/ven, gala.jpg",
+      "referenced_by": [
+        "textos/fotosfiesta.js"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "No se recibió una escena verificable de esta fiesta o actividad escolar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/grupal2.jpg",
+      "referenced_by": [
+        "textos/quien.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    },
+    {
+      "path": "textos/menu.jpg",
+      "referenced_by": [
+        "index.html"
+      ],
+      "existed_before": true,
+      "status": "ya_existente",
+      "reason": "Archivo ya presente; no se reemplaza.",
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "textos/pavo.gif",
+      "referenced_by": [
+        "textos/index.htm"
+      ],
+      "existed_before": true,
+      "status": "ya_existente",
+      "reason": "Archivo ya presente; no se reemplaza.",
+      "received_duplicates": [
+        83
+      ],
+      "candidates": [],
+      "exists_after": true
+    },
+    {
+      "path": "textos/winmp.gif",
+      "referenced_by": [
+        "textos/fiesta.htm"
+      ],
+      "existed_before": false,
+      "status": "sin_correspondencia_segura",
+      "confidence": "insuficiente",
+      "reason": "Sin correspondencia visual suficiente; el epígrafe o apodo no permite elegir una toma sin inventar.",
+      "candidates": [],
+      "exists_after": false
+    }
+  ],
+  "received_images": [
+    {
+      "id": 1,
+      "file": "originales/img_035892b883b0.jpg",
+      "thumbnail": "miniaturas/img_035892b883b0.jpg",
+      "width": 593,
+      "height": 400,
+      "sha256": "fcff23b69d13292cf45fcbb10398e73cf6fc1bbeee9e4f988173bda177352449",
+      "matches": [
+        "fotos/lib/4/asi duermen las bestias.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "file": "originales/img_05811313c68d.jpg",
+      "thumbnail": "miniaturas/img_05811313c68d.jpg",
+      "width": 793,
+      "height": 1169,
+      "sha256": "bb5497a80cd86e81c5221683ba1303e45d7d8646cff8f0a6797913115f7bccdc",
+      "matches": []
+    },
+    {
+      "id": 3,
+      "file": "originales/img_0aaca49d7c92.jpg",
+      "thumbnail": "miniaturas/img_0aaca49d7c92.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "9549058b7a92cf3911c9be4223357d1c5529c27a1437a596721e27f0f2175d31",
+      "matches": [
+        "grup_wet.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "file": "originales/img_0edbb8e13119.jpg",
+      "thumbnail": "miniaturas/img_0edbb8e13119.jpg",
+      "width": 700,
+      "height": 473,
+      "sha256": "240e2277440a2ff72fcac508feec05c2b2c08ba5085296ae1f73677156364f78",
+      "matches": []
+    },
+    {
+      "id": 5,
+      "file": "originales/img_104431f18227.jpg",
+      "thumbnail": "miniaturas/img_104431f18227.jpg",
+      "width": 734,
+      "height": 475,
+      "sha256": "5d8741a8e031c0c68800e1ad1798f6229260e3bd89b39c23910365d356b97f63",
+      "matches": [
+        "fotos/lib/1/Ah! habia algo mas que piletas en el hotel.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "file": "originales/img_11cd5842dca5.jpg",
+      "thumbnail": "miniaturas/img_11cd5842dca5.jpg",
+      "width": 480,
+      "height": 640,
+      "sha256": "b3362140f1e7c4d74fe39e6e7d91cb6251edbb3cbaf623264386e867d0654e2e",
+      "matches": [
+        "fotos/lib/3/La bebida.JPG"
+      ]
+    },
+    {
+      "id": 7,
+      "file": "originales/img_18f5135d8698.jpg",
+      "thumbnail": "miniaturas/img_18f5135d8698.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "4a276c026dcd164d74399da98eb3b5a949ffdde1f0b6a0e7a9fc3e7be044e3a5",
+      "matches": []
+    },
+    {
+      "id": 8,
+      "file": "originales/img_19891110f3f5.jpg",
+      "thumbnail": "miniaturas/img_19891110f3f5.jpg",
+      "width": 564,
+      "height": 482,
+      "sha256": "5ce8d1dc69243df51090f526a064579f2e0585d51093995f8d6db6d552d082e9",
+      "matches": [
+        "fotos/lib/1/Que rico taco!.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "file": "originales/img_19a6692792cd.jpg",
+      "thumbnail": "miniaturas/img_19a6692792cd.jpg",
+      "width": 580,
+      "height": 400,
+      "sha256": "95eaf2bbccbe860e320e07029d33298daaaec6fc3111ac9a8fc164a7c94783b6",
+      "matches": []
+    },
+    {
+      "id": 10,
+      "file": "originales/img_1d9275776fdc.jpg",
+      "thumbnail": "miniaturas/img_1d9275776fdc.jpg",
+      "width": 603,
+      "height": 400,
+      "sha256": "4d9ae20da1b8215f131a20c0cc7177489e730479079c979d6087dbde1b7e5e3c",
+      "matches": []
+    },
+    {
+      "id": 11,
+      "file": "originales/img_203e1488fb89.jpg",
+      "thumbnail": "miniaturas/img_203e1488fb89.jpg",
+      "width": 597,
+      "height": 400,
+      "sha256": "431920b82e6a6015678d0d55bcb363237e347c6903717127e7b2bc88c6134dec",
+      "matches": []
+    },
+    {
+      "id": 12,
+      "file": "originales/img_29fed5a6549a.jpg",
+      "thumbnail": "miniaturas/img_29fed5a6549a.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "520c4740d95c0b4290a712852f256bef334c05c6309e5894ca27d6ae190bda5e",
+      "matches": []
+    },
+    {
+      "id": 13,
+      "file": "originales/img_2bd6b524e419.jpg",
+      "thumbnail": "miniaturas/img_2bd6b524e419.jpg",
+      "width": 1175,
+      "height": 791,
+      "sha256": "6856cbf5657e0f101baf7670229bb1ecbb3112511d364d57c42d8b3e05bb63b3",
+      "matches": []
+    },
+    {
+      "id": 14,
+      "file": "originales/img_2be7717fd2f0.jpg",
+      "thumbnail": "miniaturas/img_2be7717fd2f0.jpg",
+      "width": 1179,
+      "height": 797,
+      "sha256": "4ee867f1505558384c10aad3af29895a5e13a9cbc35a043c87b7c2fedf65e009",
+      "matches": []
+    },
+    {
+      "id": 15,
+      "file": "originales/img_2c0cfa1ba757.jpg",
+      "thumbnail": "miniaturas/img_2c0cfa1ba757.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "8c580f957371ff504b0186b8e43a006ed9452afff5fcad7f519ff9944fa74f89",
+      "matches": [
+        "grup_eze.jpg"
+      ]
+    },
+    {
+      "id": 16,
+      "file": "originales/img_308d74b5227a.jpg",
+      "thumbnail": "miniaturas/img_308d74b5227a.jpg",
+      "width": 722,
+      "height": 483,
+      "sha256": "b610cafa33694f15f7186ec1ab1b13c8c9d2832c2e2da15ac48db01b2ee1d58f",
+      "matches": [
+        "fotos/lib/1/Lanchitasss.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "file": "originales/img_308f781e7d72.jpg",
+      "thumbnail": "miniaturas/img_308f781e7d72.jpg",
+      "width": 1181,
+      "height": 793,
+      "sha256": "fb93aa3ba687e4c1c2f6593d799d87a33379b4ae1d6853f2cef495344ea47ebf",
+      "matches": []
+    },
+    {
+      "id": 18,
+      "file": "originales/img_312c90277938.jpg",
+      "thumbnail": "miniaturas/img_312c90277938.jpg",
+      "width": 724,
+      "height": 492,
+      "sha256": "86b52dbef658e5753dc74c50db33df4b806c5a6d8f9f6162522115b1de8b2235",
+      "matches": [
+        "fotos/lib/3/Isla alcohol---digo, isla mujeres.jpg"
+      ]
+    },
+    {
+      "id": 19,
+      "file": "originales/img_34fae2f341a5.jpg",
+      "thumbnail": "miniaturas/img_34fae2f341a5.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "b9b2cdae4cdc3918567e34059d0a5eb295a2db93e19102e9396c8e3543753143",
+      "matches": []
+    },
+    {
+      "id": 20,
+      "file": "originales/img_387ca4e4fd1e.jpg",
+      "thumbnail": "miniaturas/img_387ca4e4fd1e.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "926233778b292eb4143f36226db568bc33fc399bec860a154e8a4c61f2390fdb",
+      "matches": []
+    },
+    {
+      "id": 21,
+      "file": "originales/img_3bcac06f8fe1.jpg",
+      "thumbnail": "miniaturas/img_3bcac06f8fe1.jpg",
+      "width": 826,
+      "height": 400,
+      "sha256": "646ddf30912ddc220505476d6b8edf61c39e898541174542ee2027f294a2ff7a",
+      "matches": []
+    },
+    {
+      "id": 22,
+      "file": "originales/img_3f7b6a9cc07c.jpg",
+      "thumbnail": "miniaturas/img_3f7b6a9cc07c.jpg",
+      "width": 1177,
+      "height": 797,
+      "sha256": "dd808f6415dcfee047f7b2682f72001394390a8dc1858702bfcfc6be42c36705",
+      "matches": []
+    },
+    {
+      "id": 23,
+      "file": "originales/img_45c28a22939a.jpg",
+      "thumbnail": "miniaturas/img_45c28a22939a.jpg",
+      "width": 588,
+      "height": 400,
+      "sha256": "2cc50bfeb6f174137a058676daf4b22c02dc33c370e8e87ed0576f41de092d70",
+      "matches": []
+    },
+    {
+      "id": 24,
+      "file": "originales/img_466efa4089d3.jpg",
+      "thumbnail": "miniaturas/img_466efa4089d3.jpg",
+      "width": 1175,
+      "height": 793,
+      "sha256": "9a0549fccdc9b1fc257b6d96f6dc860d63a415a9b7148a94a4f4170e7b1e381d",
+      "matches": []
+    },
+    {
+      "id": 25,
+      "file": "originales/img_477dcb66a9bb.jpg",
+      "thumbnail": "miniaturas/img_477dcb66a9bb.jpg",
+      "width": 1175,
+      "height": 787,
+      "sha256": "d28abda0201f5f7c7e93f90a9604d3eeda9ac8c39e64a1ec974e61422cd8f384",
+      "matches": [
+        "fotos/lib/1/banda gordo micro.jpg"
+      ]
+    },
+    {
+      "id": 26,
+      "file": "originales/img_4915cc8a5432.jpg",
+      "thumbnail": "miniaturas/img_4915cc8a5432.jpg",
+      "width": 878,
+      "height": 556,
+      "sha256": "7fb1b271dd707184664e2e77f4d8e9c6855a2668a324d1112d6c8765e9e8c078",
+      "matches": []
+    },
+    {
+      "id": 27,
+      "file": "originales/img_4a93db3b10e8.jpg",
+      "thumbnail": "miniaturas/img_4a93db3b10e8.jpg",
+      "width": 715,
+      "height": 1096,
+      "sha256": "1c4f5198358a2c178d036704759f29d5f37b69271f6c5fec184f49db63454246",
+      "matches": []
+    },
+    {
+      "id": 28,
+      "file": "originales/img_4cc377672293.jpg",
+      "thumbnail": "miniaturas/img_4cc377672293.jpg",
+      "width": 1179,
+      "height": 779,
+      "sha256": "5d66b0f93a57434eb8d051f4f5ed05a91d0c848455fec8b81748901d6a1e2349",
+      "matches": [
+        "fotos/lib/1/Cocobongo difrazes.jpg"
+      ]
+    },
+    {
+      "id": 29,
+      "file": "originales/img_52cd8ab8798b.jpg",
+      "thumbnail": "miniaturas/img_52cd8ab8798b.jpg",
+      "width": 464,
+      "height": 696,
+      "sha256": "3ab6155ca837b8023541fb939ba85c8709ad302a2625ad4138058d9e1fb0e393",
+      "matches": []
+    },
+    {
+      "id": 30,
+      "file": "originales/img_54dc2b5fd34f.jpg",
+      "thumbnail": "miniaturas/img_54dc2b5fd34f.jpg",
+      "width": 1175,
+      "height": 789,
+      "sha256": "f36b061278ba75658a586e9ee94b3d84e5581f040d8cee6a5d672d05609e35ed",
+      "matches": []
+    },
+    {
+      "id": 31,
+      "file": "originales/img_5745442dfd62.jpg",
+      "thumbnail": "miniaturas/img_5745442dfd62.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "ff5a95046378e1f9dc44701e0cbadb8a4455bddd87b8debca610ebb51af20794",
+      "matches": []
+    },
+    {
+      "id": 32,
+      "file": "originales/img_57bfe463b700.jpg",
+      "thumbnail": "miniaturas/img_57bfe463b700.jpg",
+      "width": 590,
+      "height": 430,
+      "sha256": "3ca747f2ea65c1b3db1da6bea0bc07764cb8e9b70d6767dfe22a1212ad6b8a4a",
+      "matches": []
+    },
+    {
+      "id": 33,
+      "file": "originales/img_5d360cabddb4.jpg",
+      "thumbnail": "miniaturas/img_5d360cabddb4.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "3617b177bb22fa929371d8ca10fafd91935dec3e07a0c2768b885df86dc6d809",
+      "matches": [
+        "fotos/lib/2/rastaboys.JPG"
+      ]
+    },
+    {
+      "id": 34,
+      "file": "originales/img_5e32d6a5c56e.jpg",
+      "thumbnail": "miniaturas/img_5e32d6a5c56e.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "15b5022d30bdb472e6dfabbe5a670380737da697d7007dbf40102aae2111b5fe",
+      "matches": []
+    },
+    {
+      "id": 35,
+      "file": "originales/img_5e738f17c117.jpg",
+      "thumbnail": "miniaturas/img_5e738f17c117.jpg",
+      "width": 655,
+      "height": 470,
+      "sha256": "df9812958e5bc85e07492436f902c43fba0c663c9a132cd48b7d9fc32d65f553",
+      "matches": [
+        "grup_esc.jpg"
+      ]
+    },
+    {
+      "id": 36,
+      "file": "originales/img_5ffd24cd6fc8.jpg",
+      "thumbnail": "miniaturas/img_5ffd24cd6fc8.jpg",
+      "width": 700,
+      "height": 470,
+      "sha256": "4bede099410f09ecfa5c6e0d84cfb5d9a41c83d1d2cf06d8d9d10ab83452c4c3",
+      "matches": [
+        "grup_tul.jpg"
+      ]
+    },
+    {
+      "id": 37,
+      "file": "originales/img_60e5a8bf631a.jpg",
+      "thumbnail": "miniaturas/img_60e5a8bf631a.jpg",
+      "width": 1179,
+      "height": 797,
+      "sha256": "dfce892cee59b7f128e499912ccb6b8dc327d913c2623afa5d23179d97a283be",
+      "matches": [
+        "fotos/lib/1/llegaste al cielo!.JPG"
+      ]
+    },
+    {
+      "id": 38,
+      "file": "originales/img_625a01d343f1.jpg",
+      "thumbnail": "miniaturas/img_625a01d343f1.jpg",
+      "width": 611,
+      "height": 449,
+      "sha256": "7f036803cb6fe7ace267fc54f32609ac17b15f482c0a826ae2e533fc8d553b2c",
+      "matches": []
+    },
+    {
+      "id": 39,
+      "file": "originales/img_65475f9cd2f8.jpg",
+      "thumbnail": "miniaturas/img_65475f9cd2f8.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "114d6d2001b29896f825b297da05cf3c744542e02788dd12a925b56f9ec34a1c",
+      "matches": []
+    },
+    {
+      "id": 40,
+      "file": "originales/img_667799104ea8.jpg",
+      "thumbnail": "miniaturas/img_667799104ea8.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "d453f032905498df876469dff53e348bf477ba225c6fe84b7312a42b02d8739b",
+      "matches": []
+    },
+    {
+      "id": 41,
+      "file": "originales/img_683393cf207d.jpg",
+      "thumbnail": "miniaturas/img_683393cf207d.jpg",
+      "width": 527,
+      "height": 359,
+      "sha256": "5c7e4d8958fe694da3bcc89cc0096518e875f0d86dc6ee557fd3756e4b106519",
+      "matches": []
+    },
+    {
+      "id": 42,
+      "file": "originales/img_6f29bb2fe6f7.jpg",
+      "thumbnail": "miniaturas/img_6f29bb2fe6f7.jpg",
+      "width": 711,
+      "height": 485,
+      "sha256": "896abbed70b11c8072cb714fc9de59ad9471bbc429101abbce0c737ec970de02",
+      "matches": [
+        "fotos/lib/1/Dicen que esas balzas son inrobables.jpg"
+      ]
+    },
+    {
+      "id": 43,
+      "file": "originales/img_6fdf9187cfa8.jpg",
+      "thumbnail": "miniaturas/img_6fdf9187cfa8.jpg",
+      "width": 1183,
+      "height": 785,
+      "sha256": "2898ae77fc1b55d7caa8dae5e7fb6484c0dd9607c3a2a9723c59f0e8e716a8b6",
+      "matches": [
+        "fotos/lib/1/Nos vamo e cancun.JPG"
+      ]
+    },
+    {
+      "id": 44,
+      "file": "originales/img_7845b1acad08.jpg",
+      "thumbnail": "miniaturas/img_7845b1acad08.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "363a0f4ee061801aafc7c62b28929197aeb9d25234936b1813847ede8fcb2207",
+      "matches": []
+    },
+    {
+      "id": 45,
+      "file": "originales/img_78b7333cefed.jpg",
+      "thumbnail": "miniaturas/img_78b7333cefed.jpg",
+      "width": 480,
+      "height": 640,
+      "sha256": "51ce62d6c2374d3cb04fe1b98227da10d4051a957ce8b7d49925399fcd11b123",
+      "matches": []
+    },
+    {
+      "id": 46,
+      "file": "originales/img_7b056b9bdd47.jpg",
+      "thumbnail": "miniaturas/img_7b056b9bdd47.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "0527c2df426b962de0860699a9fffc342ffa9f155532437d42aed60171a077df",
+      "matches": []
+    },
+    {
+      "id": 47,
+      "file": "originales/img_7b82d3bdcbc4.jpg",
+      "thumbnail": "miniaturas/img_7b82d3bdcbc4.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "1f60921529ae5709a9826cd222d0f699c9980bf27a4dd3a51936bac90c5237ea",
+      "matches": [
+        "fotos/lib/2/El Macanudo.JPG"
+      ]
+    },
+    {
+      "id": 48,
+      "file": "originales/img_7ea84ba2d41e.jpg",
+      "thumbnail": "miniaturas/img_7ea84ba2d41e.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "61237096ac80e3743ce42bde6f3a99887c0f761a91379c69756d555404245bc6",
+      "matches": []
+    },
+    {
+      "id": 49,
+      "file": "originales/img_8032a61130d2.jpg",
+      "thumbnail": "miniaturas/img_8032a61130d2.jpg",
+      "width": 833,
+      "height": 597,
+      "sha256": "4694fb3396d56a71a8ab5e649d25e2e7842e6c6ea56047bb8316d91d1263f784",
+      "matches": []
+    },
+    {
+      "id": 50,
+      "file": "originales/img_818ce97213e9.jpg",
+      "thumbnail": "miniaturas/img_818ce97213e9.jpg",
+      "width": 480,
+      "height": 640,
+      "sha256": "df652a1301210e18af12a451a8d1c9f7cd19201de945898cde546be505c7f16f",
+      "matches": []
+    },
+    {
+      "id": 51,
+      "file": "originales/img_81f1d3c1958f.jpg",
+      "thumbnail": "miniaturas/img_81f1d3c1958f.jpg",
+      "width": 694,
+      "height": 487,
+      "sha256": "5a0604ebae37d2f19ff68f53c703fc632657feafbaa45e4f65b3fbc66070c926",
+      "matches": []
+    },
+    {
+      "id": 52,
+      "file": "originales/img_83fa1e5aa2eb.jpg",
+      "thumbnail": "miniaturas/img_83fa1e5aa2eb.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "7a327ee7b293d084be41e3c51fd017df7ec14943a531998b47facfc81a7e69e4",
+      "matches": []
+    },
+    {
+      "id": 53,
+      "file": "originales/img_85c2e90761d7.jpg",
+      "thumbnail": "miniaturas/img_85c2e90761d7.jpg",
+      "width": 707,
+      "height": 500,
+      "sha256": "b39368fbe3e64adb5947b9eadc33bfbdcc5959db265d5541254599c90a54c259",
+      "matches": []
+    },
+    {
+      "id": 54,
+      "file": "originales/img_876760aa685f.jpg",
+      "thumbnail": "miniaturas/img_876760aa685f.jpg",
+      "width": 1192,
+      "height": 805,
+      "sha256": "77cb5a99e392a37711d4698e577d2e33b03af35fc45094d3d4e5ad33b56d52c6",
+      "matches": [
+        "fotos/lib/1/A comeeeer.jpg"
+      ]
+    },
+    {
+      "id": 55,
+      "file": "originales/img_8e60f332d9bf.jpg",
+      "thumbnail": "miniaturas/img_8e60f332d9bf.jpg",
+      "width": 1095,
+      "height": 719,
+      "sha256": "f5c4112165826ecd1debf09940271fafd82ea6a3db8dd000dab2db8100405f59",
+      "matches": [
+        "fotos/lib/1/Lanchitasss_aprende a manejar imbecil!!.jpg"
+      ]
+    },
+    {
+      "id": 56,
+      "file": "originales/img_8eff1b747bf4.jpg",
+      "thumbnail": "miniaturas/img_8eff1b747bf4.jpg",
+      "width": 1175,
+      "height": 799,
+      "sha256": "8dfa5cc6d14f15b17eb1eff23030fd57fa21722cd831adf3e5d31daa1a3de468",
+      "matches": []
+    },
+    {
+      "id": 57,
+      "file": "originales/img_9645c744c0e2.jpg",
+      "thumbnail": "miniaturas/img_9645c744c0e2.jpg",
+      "width": 795,
+      "height": 1175,
+      "sha256": "5cf298ba69091b6a92fd78f9ea0d64b3f17fbae4d0effb0f9ce10d9bd1ace06c",
+      "matches": [
+        "fotos/lib/1/trencitooo.JPG"
+      ]
+    },
+    {
+      "id": 58,
+      "file": "originales/img_9925e4439287.jpg",
+      "thumbnail": "miniaturas/img_9925e4439287.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "35d1f26a0fd4f83de6a2c13c874897b03a26f6d1aac3b3b3b20da2256343e435",
+      "matches": []
+    },
+    {
+      "id": 59,
+      "file": "originales/img_99c9987693e0.jpg",
+      "thumbnail": "miniaturas/img_99c9987693e0.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "528d68b28d18cb7a8fad71c3f527fe02c455cfc366d63aa2c37fe036709bc8ee",
+      "matches": []
+    },
+    {
+      "id": 60,
+      "file": "originales/img_9ca9cceaaa2e.jpg",
+      "thumbnail": "miniaturas/img_9ca9cceaaa2e.jpg",
+      "width": 736,
+      "height": 500,
+      "sha256": "faee4992989d651609f03b8d6a43149e84883049b85c8684b56911449d011ed9",
+      "matches": [
+        "fotos/lib/4/Quebrados en el barco.jpg"
+      ]
+    },
+    {
+      "id": 61,
+      "file": "originales/img_9f592d19a8c2.jpg",
+      "thumbnail": "miniaturas/img_9f592d19a8c2.jpg",
+      "width": 793,
+      "height": 1175,
+      "sha256": "e7bdc3aa6c65048b63f276c8735a2377bfe88e8e4665ce40266c01ac4c921978",
+      "matches": []
+    },
+    {
+      "id": 62,
+      "file": "originales/img_a0c0cbb2af14.jpg",
+      "thumbnail": "miniaturas/img_a0c0cbb2af14.jpg",
+      "width": 651,
+      "height": 470,
+      "sha256": "076383e589016aaa24d47d793b7baed8d76ddd6a36e7edf791abcc8abd7ad680",
+      "matches": [
+        "grup_barcos.jpg"
+      ]
+    },
+    {
+      "id": 63,
+      "file": "originales/img_a232154db2cd.jpg",
+      "thumbnail": "miniaturas/img_a232154db2cd.jpg",
+      "width": 1175,
+      "height": 789,
+      "sha256": "1aa1de31e8392ae25d5e4d798f584022ebc66c441190794c9b5737a716acae20",
+      "matches": []
+    },
+    {
+      "id": 64,
+      "file": "originales/img_aa256443e87a.jpg",
+      "thumbnail": "miniaturas/img_aa256443e87a.jpg",
+      "width": 1177,
+      "height": 783,
+      "sha256": "a8c657aea73466c28b0521c66704a6ab186ba499d158c7add0d392d64bed75d3",
+      "matches": [
+        "fotos/lib/1/todos al aguaaa.jpg"
+      ]
+    },
+    {
+      "id": 65,
+      "file": "originales/img_ab7c7a44b8f1.jpg",
+      "thumbnail": "miniaturas/img_ab7c7a44b8f1.jpg",
+      "width": 598,
+      "height": 414,
+      "sha256": "74bd5832ae07961ad7a60daddc7a09dfe0a7d389c593d4b254870efcd429d45a",
+      "matches": []
+    },
+    {
+      "id": 66,
+      "file": "originales/img_abdc917c012c.jpg",
+      "thumbnail": "miniaturas/img_abdc917c012c.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "992237a066fb0f4bb095a6ae3e89b758463598c5a0e1836ef080081e46d581cb",
+      "matches": []
+    },
+    {
+      "id": 67,
+      "file": "originales/img_b034868f60f8.jpg",
+      "thumbnail": "miniaturas/img_b034868f60f8.jpg",
+      "width": 1179,
+      "height": 791,
+      "sha256": "60c9203130f2f92805a8dd345e6dcc60e778ce3ab911ad7451e0241469f0a8c3",
+      "matches": [
+        "fotos/lib/4/Fisura en la Arena.jpg"
+      ]
+    },
+    {
+      "id": 68,
+      "file": "originales/img_b13e59760b43.jpg",
+      "thumbnail": "miniaturas/img_b13e59760b43.jpg",
+      "width": 714,
+      "height": 489,
+      "sha256": "467c92caaf20bec1f717c96a6c69f29c7a4c08107192568ac9927a1ff8bca229",
+      "matches": [
+        "fotos/lib/1/Xel-ha.jpg"
+      ]
+    },
+    {
+      "id": 69,
+      "file": "originales/img_b1e22af4e23e.jpg",
+      "thumbnail": "miniaturas/img_b1e22af4e23e.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "80d4a9722c8fbcfcff3792841437686aab64b8b5a7d67fc1bf079ffee0eb7af5",
+      "matches": []
+    },
+    {
+      "id": 70,
+      "file": "originales/img_b265594558ef.jpg",
+      "thumbnail": "miniaturas/img_b265594558ef.jpg",
+      "width": 533,
+      "height": 400,
+      "sha256": "61b602cabf565f6ea820d7bff64dad50bbd2dd0cde4c8d8bc777a190adce4250",
+      "matches": [
+        "fotos/lib/3/Una obra maestra_Hic!.jpg"
+      ]
+    },
+    {
+      "id": 71,
+      "file": "originales/img_b50fdfbebe33.jpg",
+      "thumbnail": "miniaturas/img_b50fdfbebe33.jpg",
+      "width": 596,
+      "height": 400,
+      "sha256": "acf4a69d3aadccde9b769f64b8b484435ad74b5c4a999db497adde1881a7814f",
+      "matches": []
+    },
+    {
+      "id": 72,
+      "file": "originales/img_c0122a31eae9.jpg",
+      "thumbnail": "miniaturas/img_c0122a31eae9.jpg",
+      "width": 742,
+      "height": 483,
+      "sha256": "1d6710c93a35a106a99537170cdddc944af85ccba698ba2f3683f4d635abc411",
+      "matches": [
+        "fotos/lib/1/Playaaaa1.jpg"
+      ]
+    },
+    {
+      "id": 73,
+      "file": "originales/img_c7444cb68f82.jpg",
+      "thumbnail": "miniaturas/img_c7444cb68f82.jpg",
+      "width": 1175,
+      "height": 795,
+      "sha256": "907094a2cc9cedf8d263d781e12e73ce51401fd0ee3432f81c0556fe7701eb1e",
+      "matches": []
+    },
+    {
+      "id": 74,
+      "file": "originales/img_c84f74f7571b.jpg",
+      "thumbnail": "miniaturas/img_c84f74f7571b.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "8447ba3f5270e5fea821d9aa1317ea536bff162d621bf80198e815978e6daeaf",
+      "matches": []
+    },
+    {
+      "id": 75,
+      "file": "originales/img_caefbe036944.jpg",
+      "thumbnail": "miniaturas/img_caefbe036944.jpg",
+      "width": 1175,
+      "height": 793,
+      "sha256": "e35ce2458eaeb2ebd0d3ea8600990be6f8015d46873551ff01e775fe0db667bd",
+      "matches": [
+        "fotos/lib/1/tireeen tireeen.jpg"
+      ]
+    },
+    {
+      "id": 76,
+      "file": "originales/img_ccac7fd58f5c.jpg",
+      "thumbnail": "miniaturas/img_ccac7fd58f5c.jpg",
+      "width": 1181,
+      "height": 789,
+      "sha256": "64c3850c38ecc91ee9fb2977481272e0310a176329b7582d33eea5ed950bc10a",
+      "matches": [
+        "fotos/lib/3/Mama, te juro que era jugo!.jpg"
+      ]
+    },
+    {
+      "id": 77,
+      "file": "originales/img_ce9c929e2408.jpg",
+      "thumbnail": "miniaturas/img_ce9c929e2408.jpg",
+      "width": 1175,
+      "height": 799,
+      "sha256": "f8f7440500f0b3fb61d237701aa02e4f1f601bcd32297d0411d62cfcdd466db7",
+      "matches": [
+        "fotos/lib/1/pareja en tulum.jpg"
+      ]
+    },
+    {
+      "id": 78,
+      "file": "originales/img_cf6c4992492a.jpg",
+      "thumbnail": "miniaturas/img_cf6c4992492a.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "93a482ef51deaa9741f41adc18046e469af1204110604a5b0aeadf3e6c0bf963",
+      "matches": []
+    },
+    {
+      "id": 79,
+      "file": "originales/img_d391d9951567.jpg",
+      "thumbnail": "miniaturas/img_d391d9951567.jpg",
+      "width": 1177,
+      "height": 799,
+      "sha256": "f23196a53d1679968abee555fa825bbca993004880ccddbacb5dd26c513a7a6e",
+      "matches": []
+    },
+    {
+      "id": 80,
+      "file": "originales/img_d48991316f3d.jpg",
+      "thumbnail": "miniaturas/img_d48991316f3d.jpg",
+      "width": 1173,
+      "height": 797,
+      "sha256": "6d55143ebb36886fc9340b855c1221d8a1d8810383ccf6ae8d28168241abf5e5",
+      "matches": [
+        "grup_todos.jpg"
+      ]
+    },
+    {
+      "id": 81,
+      "file": "originales/img_dae8920538d0.jpg",
+      "thumbnail": "miniaturas/img_dae8920538d0.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "e015af732d78787f29ea6775a5248c10735b9f4124b2b511eeb703a110aed8a7",
+      "matches": [
+        "fotos/lib/1/sports cancun.jpg"
+      ]
+    },
+    {
+      "id": 82,
+      "file": "originales/img_db1c1b992bc7.jpg",
+      "thumbnail": "miniaturas/img_db1c1b992bc7.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "dd9edb0631284aa9b508b80c4edb7c9335ff71a256d58db9226484ea2888dd62",
+      "matches": [
+        "fotos/lib/3/Los artistas, con su obra.JPG"
+      ]
+    },
+    {
+      "id": 83,
+      "file": "originales/img_ded9063eb674.gif",
+      "thumbnail": "miniaturas/img_ded9063eb674.jpg",
+      "width": 444,
+      "height": 500,
+      "sha256": "350826e9afa6fe1ba73232031d99d5f1c2d3fa678b9c9d9e832c6e935eb47065",
+      "matches": []
+    },
+    {
+      "id": 84,
+      "file": "originales/img_e716de908b5e.jpg",
+      "thumbnail": "miniaturas/img_e716de908b5e.jpg",
+      "width": 569,
+      "height": 400,
+      "sha256": "e92e9c2444fa02d064089f21f559570d0bb39c836ba81d0cb091da43f316dde3",
+      "matches": []
+    },
+    {
+      "id": 85,
+      "file": "originales/img_e9ed38894448.jpg",
+      "thumbnail": "miniaturas/img_e9ed38894448.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "a5e6e4236d833797175f57aaf15ab20d33a33a7c626e5ba60a0653071fb09efa",
+      "matches": []
+    },
+    {
+      "id": 86,
+      "file": "originales/img_eeb7ce47fa70.jpg",
+      "thumbnail": "miniaturas/img_eeb7ce47fa70.jpg",
+      "width": 480,
+      "height": 640,
+      "sha256": "e8262c5e89cdcde6e449426554bd567eaa3ca8b101bb26b6db5aeeefdb5fff01",
+      "matches": []
+    },
+    {
+      "id": 87,
+      "file": "originales/img_efa8bcd02159.jpg",
+      "thumbnail": "miniaturas/img_efa8bcd02159.jpg",
+      "width": 1175,
+      "height": 799,
+      "sha256": "b885a83015e6b3d4917a17e7c7447934ee2b3eabadf8c7c6c2adc65f64a200ec",
+      "matches": []
+    },
+    {
+      "id": 88,
+      "file": "originales/img_f1e167f9ad2c.jpg",
+      "thumbnail": "miniaturas/img_f1e167f9ad2c.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "8da2f35ef7c23487e30e969b00bd53772b1aa7e8e3590196a8790ef35bd5d94a",
+      "matches": []
+    },
+    {
+      "id": 89,
+      "file": "originales/img_f3c33b99faab.jpg",
+      "thumbnail": "miniaturas/img_f3c33b99faab.jpg",
+      "width": 706,
+      "height": 480,
+      "sha256": "1a776ecc9633f995757d93c9f2cc26e545fb61b82ccd9a25c617ef9cc47a15a7",
+      "matches": [
+        "fotos/lib/3/Lo que hace el alcohol.jpg"
+      ]
+    },
+    {
+      "id": 90,
+      "file": "originales/img_f52638549ee4.jpg",
+      "thumbnail": "miniaturas/img_f52638549ee4.jpg",
+      "width": 593,
+      "height": 400,
+      "sha256": "55c8849b513dd801ec11e9d2434788c01967075be8a2cf20a9ce20155d7e2ef7",
+      "matches": []
+    },
+    {
+      "id": 91,
+      "file": "originales/img_f537a663b0f8.jpg",
+      "thumbnail": "miniaturas/img_f537a663b0f8.jpg",
+      "width": 1192,
+      "height": 805,
+      "sha256": "c4f548010bf1b9c07d313fd0d66f0e3de2b05d321b89a695561cbee11c95cfcb",
+      "matches": []
+    },
+    {
+      "id": 92,
+      "file": "originales/img_f7192599c68c.jpg",
+      "thumbnail": "miniaturas/img_f7192599c68c.jpg",
+      "width": 1177,
+      "height": 799,
+      "sha256": "0a9601d3a3011218556142ac8d7469f4cd58089ddd42051a69782e80db09ed66",
+      "matches": []
+    },
+    {
+      "id": 93,
+      "file": "originales/img_f84acdb95e7c.jpg",
+      "thumbnail": "miniaturas/img_f84acdb95e7c.jpg",
+      "width": 800,
+      "height": 337,
+      "sha256": "703d0866328dc837353cefb435a6f95cd9d82dbeadca11ecc3b0728be541f4b6",
+      "matches": []
+    },
+    {
+      "id": 94,
+      "file": "originales/img_f92ba516b6e4.jpg",
+      "thumbnail": "miniaturas/img_f92ba516b6e4.jpg",
+      "width": 1179,
+      "height": 799,
+      "sha256": "e45d8d8dd695c59e656c6ff1cc4fb8738dfbab8373cacc9540c104d54f28aeb8",
+      "matches": []
+    },
+    {
+      "id": 95,
+      "file": "originales/img_fb81b26a8b96.jpg",
+      "thumbnail": "miniaturas/img_fb81b26a8b96.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "ced6c5118c1b96dff01263b5800d35b113e1e3b76e786553832b89e45a7c746f",
+      "matches": [
+        "fotos/lib/1/tulum.JPG"
+      ]
+    },
+    {
+      "id": 96,
+      "file": "originales/img_fdfe04b34418.jpg",
+      "thumbnail": "miniaturas/img_fdfe04b34418.jpg",
+      "width": 640,
+      "height": 480,
+      "sha256": "48a9072b936177a3f7d3e8359c04d702b715b5f04cd9d2c97ba583f80b6e179b",
+      "matches": []
+    }
+  ],
+  "similar_copies": [
+    [
+      11,
+      25
+    ],
+    [
+      30,
+      63
+    ],
+    [
+      54,
+      91
+    ],
+    [
+      56,
+      77
+    ],
+    [
+      67,
+      71
+    ],
+    [
+      75,
+      90
+    ]
+  ]
+}
